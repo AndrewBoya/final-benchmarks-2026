@@ -1,15 +1,10 @@
-(define (helper x)
-  (add1 x))
+(define (g x) (add1 x))
 
-(define (add3 x)
-  (+ (helper x) 2))
+(define (h x)
+  (g (g x)))
 
-(define (adjust x y)
-  (+ (add3 x) (helper y)))
+(define (f n acc)
+  (if (< n 1) acc
+      (f (sub1 n) (h acc))))
 
-(define (loop n acc)
-  (if (= n 0)
-      acc
-      (loop (sub1 n) (adjust acc 1))))
-
-(print (loop 500000 0))
+(f 40000 0)

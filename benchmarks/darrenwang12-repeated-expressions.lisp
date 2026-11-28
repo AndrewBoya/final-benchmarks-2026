@@ -1,13 +1,8 @@
-(define (loop n acc)
-  (if (= n 0)
+(define (f n acc)
+  (if (< n 1)
       acc
-      (loop (sub1 n)
-            (+ acc
-               (+ (+ (+ (+ (+ n 3) (- n 1))
-                        (+ (- n 4) (+ n 2)))
-                     (+ (+ (+ n 3) (- n 1))
-                        (+ (- n 4) (+ n 2))))
-                  (+ (+ (+ n 5) (- n 2))
-                     (+ (+ n 5) (- n 2))))))))
+      (f (sub1 n)
+        (+ (+ acc (- n 2))
+           (- n 2)))))
 
-(print (loop 500000 0))
+(f 30000 0)
