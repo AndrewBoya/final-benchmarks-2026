@@ -1,6 +1,6 @@
 name: Validate tests against reference
 on: 
-    pull_request_target: 
+    pull_request: 
         types: [opened, review_requested, ready_for_review, edited, synchronize]
     issue_comment:
         types: [created, deleted]
