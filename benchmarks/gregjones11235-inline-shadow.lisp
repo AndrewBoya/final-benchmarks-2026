@@ -1,6 +1,6 @@
-(define (square x) (* x x))
+(define (double x) (+ x x))
 (define (add2 x) (add1 (add1 x)))
-(define (dist2 x y) (+ (square x) (square y)))
+(define (dist2 x y) (+ (double x) (double y)))
 
 (define (inner i j acc)
   (if (zero? j)
