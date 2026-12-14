@@ -22,8 +22,8 @@ jobs:
       - name: Check out assignments repo
         uses: actions/checkout@v4
         with:
-          repository: BrownCS1260-fall-2023/finalhw-stencil
-          ref: d56f2cfff74997735a2a6597757780e9ea9b1616
+          repository: browncs1260-fall-2026/template-finalhw-stencil
+          ref: 1216c91559ac9b3bbfbac3926b57724469e08d71
           submodules: recursive
           path: hw
           persist-credentials: false
